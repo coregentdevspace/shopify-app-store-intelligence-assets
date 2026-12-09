@@ -1,0 +1,3160 @@
+[
+  {
+    "recordType": "app",
+    "schemaVersion": "2.0",
+    "runId": "o5Z808p4RDEJC1QYX",
+    "observedAt": "2026-12-09T00:12:06.706Z",
+    "handle": "judgeme",
+    "appUrl": "https://apps.shopify.com/judgeme",
+    "name": "Judge.me Product Reviews App",
+    "requested": true,
+    "profileStatus": "profiled",
+    "profileReason": null,
+    "tagline": "Send unlimited, automatic review requests via email, SMS, and push. Display stars and reviews on storefront, share reviews on social media and Google Shopping.",
+    "developerName": "Judge.me",
+    "developerUrl": "https://apps.shopify.com/partners/judge-me",
+    "launchDate": "2015-06-25",
+    "builtForShopify": true,
+    "rating": 5,
+    "reviewCount": 51246,
+    "ratingBreakdown": {
+      "1": 157,
+      "2": 41,
+      "3": 81,
+      "4": 835,
+      "5": 50132
+    },
+    "pricingHint": "Free plan available",
+    "pricingSummary": "Free plan available. Free trial available.",
+    "pricingModel": "free_plan_and_paid",
+    "hasFreePlan": true,
+    "hasFreeTrial": true,
+    "lowestPaidMonthlyPrice": "15.00",
+    "currency": "USD",
+    "pricesAreLocalEstimates": false,
+    "priceNote": null,
+    "planCount": 2,
+    "pricingPlans": [
+      {
+        "name": "Forever Free",
+        "type": "free",
+        "amount": "0.00",
+        "currency": null,
+        "billingPeriod": null,
+        "annualAmount": null,
+        "annualSavingsPercent": null,
+        "trialDays": null,
+        "terms": null,
+        "features": [
+          "Unlimited product and store reviews",
+          "Unlimited visual reviews (photos/videos)",
+          "Review widget & star rating badge",
+          "Carousels (Video, Cards, Testimonials)",
+          "Google reviews sync & rich snippets",
+          "Trust badge and medals",
+          "Sync with Shop App, Etsy, Amazon",
+          "Reviews importer & AliExpress sync"
+        ]
+      },
+      {
+        "name": "Awesome",
+        "type": "fixed",
+        "amount": "15.00",
+        "currency": "USD",
+        "billingPeriod": "month",
+        "annualAmount": null,
+        "annualSavingsPercent": null,
+        "trialDays": 15,
+        "terms": null,
+        "features": [
+          "AI (replies, summary, translations)",
+          "130+ integrations, inc. Klaviyo, Gorgias",
+          "16 widgets (Snippets, Q&A, Reviews Page)",
+          "Advanced collection (auto-reminder, etc)",
+          "Coupons & Referrals",
+          "Google Shopping",
+          "Meta & TikTokShop sync, SocialMedia push",
+          "Customize widgets and email design, CSS"
+        ]
+      }
+    ],
+    "categories": [
+      {
+        "handle": "marketing-and-conversion-social-trust-product-reviews",
+        "name": "Product reviews"
+      },
+      {
+        "handle": "store-design-site-optimization-seo",
+        "name": "SEO"
+      }
+    ],
+    "categoryFeatures": [
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Testimonials",
+        "featureHandle": "cf.product_reviews.display_options.testimonials"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Photo reviews",
+        "featureHandle": "cf.product_reviews.display_options.photo_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Video reviews",
+        "featureHandle": "cf.product_reviews.display_options.video_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Star ratings",
+        "featureHandle": "cf.product_reviews.display_options.star_ratings"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Badges",
+        "featureHandle": "cf.product_reviews.display_options.badges"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Carousels",
+        "featureHandle": "cf.product_reviews.display_options.carousels"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Media galleries",
+        "featureHandle": "cf.product_reviews.display_options.media_galleries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Grid layout",
+        "featureHandle": "cf.product_reviews.display_options.grid_layout"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Tabs or sidebars",
+        "featureHandle": "cf.product_reviews.display_options.tabs_or_sidebars"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "All reviews page",
+        "featureHandle": "cf.product_reviews.display_options.all_reviews_page"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Top reviews",
+        "featureHandle": "cf.product_reviews.display_options.top_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review summaries",
+        "featureHandle": "cf.product_reviews.display_options.review_summaries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Q&A",
+        "featureHandle": "cf.product_reviews.display_options.q_and_a"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Product grouping",
+        "featureHandle": "cf.product_reviews.display_options.product_grouping"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Filtering",
+        "featureHandle": "cf.product_reviews.display_options.filtering"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Rich snippets",
+        "featureHandle": "cf.product_reviews.display_options.rich_snippets"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Email requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.email_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "SMS requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.sms_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Push notifications",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.push_notifications"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Social media UGC",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.social_media_ugc"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Forms",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.forms"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Surveys",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.surveys"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "QR codes",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.qr_codes"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Promotions",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.promotions"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Referrals",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.referrals"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Import and export",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.import_and_export"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review migration",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_migration"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review syndication",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_syndication"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Automations",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.automations"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Custom requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.custom_requests"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Backlinks",
+        "featureHandle": "cf.seo.seo_tools.backlinks"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Meta tags",
+        "featureHandle": "cf.seo.seo_tools.meta_tags"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Rich snippets",
+        "featureHandle": "cf.seo.seo_tools.rich_snippets"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "JSON-LD",
+        "featureHandle": "cf.seo.seo_tools.json_ld"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Metadata optimization",
+        "featureHandle": "cf.seo.seo_tools.metadata_optimization"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Reporting",
+        "featureHandle": "cf.seo.monitoring_performance.reporting"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Analytics",
+        "featureHandle": "cf.seo.monitoring_performance.analytics"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Tracking",
+        "featureHandle": "cf.seo.monitoring_performance.tracking"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Testing",
+        "featureHandle": "cf.seo.monitoring_performance.testing"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "A/B testing",
+        "featureHandle": "cf.seo.monitoring_performance.a_b_testing"
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish",
+      "French",
+      "Italian",
+      "Portuguese (Brazil)",
+      "German",
+      "Dutch",
+      "Japanese",
+      "Chinese (Simplified)",
+      "Chinese (Traditional)",
+      "Turkish",
+      "Polish",
+      "Swedish",
+      "Danish",
+      "Romanian"
+    ],
+    "worksWith": [
+      "Checkout",
+      "Customer accounts",
+      "Shopify Flow",
+      "Shopify Admin",
+      "AfterShip: Order Tracking",
+      "Gorgias: Chat/Support",
+      "Klaviyo: Email Marketing",
+      "LoyaltyLion: Loyalty & Rewards",
+      "PageFly Landing Page Builder",
+      "PushOwl: Push Notifications"
+    ],
+    "iconUrl": "https://cdn.shopify.com/app-store/listing_images/8cada0f5da411a64e756606bb036f1ed/icon/CIfp9fWd34sDEAE=.png",
+    "topPosition": 1,
+    "topPositionSource": "search: product reviews",
+    "topPositionChange": "unchanged",
+    "positionCount": 1,
+    "positions": [
+      {
+        "sourceType": "search",
+        "sourceId": "product reviews",
+        "sourceTitle": "product reviews",
+        "position": 1,
+        "page": 1,
+        "sponsored": false,
+        "previousPosition": 1,
+        "positionDelta": 0,
+        "positionChange": "unchanged",
+        "listingComplete": true
+      }
+    ],
+    "changeStatus": "changed",
+    "changeTypes": [
+      "review_count_changed"
+    ],
+    "changes": [
+      {
+        "changeType": "review_count_changed",
+        "field": "reviewCount",
+        "oldValue": 51150,
+        "newValue": 51246,
+        "delta": 96
+      }
+    ],
+    "previousObservedAt": "2026-12-06T13:53:06.706Z"
+  },
+  {
+    "recordType": "app",
+    "schemaVersion": "2.0",
+    "runId": "o5Z808p4RDEJC1QYX",
+    "observedAt": "2026-12-09T00:12:08.909Z",
+    "handle": "loox",
+    "appUrl": "https://apps.shopify.com/loox",
+    "name": "Loox ‑ Product Reviews App",
+    "requested": true,
+    "profileStatus": "profiled",
+    "profileReason": null,
+    "tagline": "Turn customer love into sales. Product reviews, referrals and social proof upsells with Loox for Shopify and Shopify Plus. 100,000 ecommerce businesses use Loox",
+    "developerName": "Loox",
+    "developerUrl": "https://apps.shopify.com/partners/loox",
+    "launchDate": "2015-10-16",
+    "builtForShopify": true,
+    "rating": 4.9,
+    "reviewCount": 10244,
+    "ratingBreakdown": {
+      "1": 167,
+      "2": 28,
+      "3": 46,
+      "4": 353,
+      "5": 9650
+    },
+    "pricingHint": "Free plan available",
+    "pricingSummary": "Free plan available. Free trial available.",
+    "pricingModel": "free_plan_and_paid",
+    "hasFreePlan": true,
+    "hasFreeTrial": true,
+    "lowestPaidMonthlyPrice": "49.99",
+    "currency": "USD",
+    "pricesAreLocalEstimates": false,
+    "priceNote": null,
+    "planCount": 3,
+    "pricingPlans": [
+      {
+        "name": "Beginner",
+        "type": "free",
+        "amount": "0.00",
+        "currency": null,
+        "billingPeriod": null,
+        "annualAmount": null,
+        "annualSavingsPercent": null,
+        "trialDays": null,
+        "terms": null,
+        "features": [
+          "Review request emails & reminders",
+          "Offer discounts for photo reviews",
+          "17+ widgets (Snippets, Carousels, etc.)",
+          "SEO: Google rich snippets & schema",
+          "Turn reviews into social posts & stories",
+          "Shop app syndication",
+          "24/7 chat and email support",
+          "Up to 500 orders"
+        ]
+      },
+      {
+        "name": "Convert",
+        "type": "hybrid",
+        "amount": "49.99",
+        "currency": "USD",
+        "billingPeriod": "month",
+        "annualAmount": null,
+        "annualSavingsPercent": null,
+        "trialDays": 14,
+        "terms": "300 orders included in base price + $50 per additional 300 orders",
+        "features": [
+          "AI Smart Sorting & Review Highlights",
+          "AI Summaries & Review Stories",
+          "AI Translations & Replies",
+          "Video reviews",
+          "Reviews on product bundles",
+          "Referrals: Post-purchase and on-site",
+          "Google, Meta, TikTok syndication",
+          "Integrations, API access, and webhooks"
+        ]
+      },
+      {
+        "name": "Unlimited",
+        "type": "fixed",
+        "amount": "299.99",
+        "currency": "USD",
+        "billingPeriod": "month",
+        "annualAmount": null,
+        "annualSavingsPercent": null,
+        "trialDays": 14,
+        "terms": null,
+        "features": [
+          "Unlimited access to all features",
+          "Priority support"
+        ]
+      }
+    ],
+    "categories": [
+      {
+        "handle": "marketing-and-conversion-social-trust-product-reviews",
+        "name": "Product reviews"
+      },
+      {
+        "handle": "marketing-and-conversion-social-trust-social-proof",
+        "name": "Social proof"
+      }
+    ],
+    "categoryFeatures": [
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Testimonials",
+        "featureHandle": "cf.product_reviews.display_options.testimonials"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Photo reviews",
+        "featureHandle": "cf.product_reviews.display_options.photo_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Video reviews",
+        "featureHandle": "cf.product_reviews.display_options.video_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Star ratings",
+        "featureHandle": "cf.product_reviews.display_options.star_ratings"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Badges",
+        "featureHandle": "cf.product_reviews.display_options.badges"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Carousels",
+        "featureHandle": "cf.product_reviews.display_options.carousels"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Media galleries",
+        "featureHandle": "cf.product_reviews.display_options.media_galleries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Grid layout",
+        "featureHandle": "cf.product_reviews.display_options.grid_layout"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Tabs or sidebars",
+        "featureHandle": "cf.product_reviews.display_options.tabs_or_sidebars"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "All reviews page",
+        "featureHandle": "cf.product_reviews.display_options.all_reviews_page"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Top reviews",
+        "featureHandle": "cf.product_reviews.display_options.top_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review highlights",
+        "featureHandle": "cf.product_reviews.display_options.review_highlights"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review summaries",
+        "featureHandle": "cf.product_reviews.display_options.review_summaries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Product grouping",
+        "featureHandle": "cf.product_reviews.display_options.product_grouping"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Filtering",
+        "featureHandle": "cf.product_reviews.display_options.filtering"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Rich snippets",
+        "featureHandle": "cf.product_reviews.display_options.rich_snippets"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Email requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.email_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Social media UGC",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.social_media_ugc"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Pop-ups",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.pop_ups"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Forms",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.forms"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Promotions",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.promotions"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Referrals",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.referrals"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Import and export",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.import_and_export"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review migration",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_migration"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review syndication",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_syndication"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Automations",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.automations"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Custom requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.custom_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "UGC",
+        "featureHandle": "cf.social_proof.content_types.ugc"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Photos",
+        "featureHandle": "cf.social_proof.content_types.photos"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Videos",
+        "featureHandle": "cf.social_proof.content_types.videos"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Reviews",
+        "featureHandle": "cf.social_proof.content_types.reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Review count",
+        "featureHandle": "cf.social_proof.display_options.review_count"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Custom notifications",
+        "featureHandle": "cf.social_proof.display_options.custom_notifications"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Multi-language",
+        "featureHandle": "cf.social_proof.display_options.multi_language"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Shoppable feeds",
+        "featureHandle": "cf.social_proof.display_options.shoppable_feeds"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Custom layouts",
+        "featureHandle": "cf.social_proof.display_options.custom_layouts"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Engagement tracking",
+        "featureHandle": "cf.social_proof.analytics.engagement_tracking"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Conversion tracking",
+        "featureHandle": "cf.social_proof.analytics.conversion_tracking"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "worksWith": [
+      "Checkout",
+      "Customer accounts",
+      "Shopify Flow",
+      "Shopify Admin",
+      "Google Shopping and SEO",
+      "Klaviyo Email Marketing & SMS",
+      "Loyalty Lion Rewards Referrals",
+      "Meta Shops Facebook Instagram",
+      "Omnisend Email Marketing & SMS",
+      "Shop App"
+    ],
+    "iconUrl": "https://cdn.shopify.com/app-store/listing_images/252ae7c55fa0e8a35df7f6ff3c8c1596/icon/CPLp1Kb0lu8CEAE=.jpg",
+    "topPosition": 3,
+    "topPositionSource": "search: product reviews",
+    "topPositionChange": "unchanged",
+    "positionCount": 1,
+    "positions": [
+      {
+        "sourceType": "search",
+        "sourceId": "product reviews",
+        "sourceTitle": "product reviews",
+        "position": 3,
+        "page": 1,
+        "sponsored": false,
+        "previousPosition": 3,
+        "positionDelta": 0,
+        "positionChange": "unchanged",
+        "listingComplete": true
+      }
+    ],
+    "changeStatus": "changed",
+    "changeTypes": [
+      "review_count_changed"
+    ],
+    "changes": [
+      {
+        "changeType": "review_count_changed",
+        "field": "reviewCount",
+        "oldValue": 10231,
+        "newValue": 10244,
+        "delta": 13
+      }
+    ],
+    "previousObservedAt": "2026-12-06T13:53:06.706Z"
+  },
+  {
+    "recordType": "app",
+    "schemaVersion": "2.0",
+    "runId": "o5Z808p4RDEJC1QYX",
+    "observedAt": "2026-12-09T00:12:11.051Z",
+    "handle": "yotpo-social-reviews",
+    "appUrl": "https://apps.shopify.com/yotpo-social-reviews",
+    "name": "Yotpo: Product Reviews App",
+    "requested": true,
+    "profileStatus": "profiled",
+    "profileReason": null,
+    "tagline": "Easily collect and display product reviews (photos and videos) and ratings to showcase social proof, build trust, and boost sales.",
+    "developerName": "Yotpo",
+    "developerUrl": "https://apps.shopify.com/partners/yotpo",
+    "launchDate": "2011-11-15",
+    "builtForShopify": false,
+    "rating": 4.8,
+    "reviewCount": 4618,
+    "ratingBreakdown": {
+      "1": 134,
+      "2": 44,
+      "3": 35,
+      "4": 156,
+      "5": 4249
+    },
+    "pricingHint": null,
+    "pricingSummary": "Free plan available",
+    "pricingModel": "free_plan_and_paid",
+    "hasFreePlan": true,
+    "hasFreeTrial": false,
+    "lowestPaidMonthlyPrice": "15.00",
+    "currency": "USD",
+    "pricesAreLocalEstimates": false,
+    "priceNote": null,
+    "planCount": 3,
+    "pricingPlans": [
+      {
+        "name": "Free",
+        "type": "free",
+        "amount": "0.00",
+        "currency": null,
+        "billingPeriod": null,
+        "annualAmount": null,
+        "annualSavingsPercent": null,
+        "trialDays": null,
+        "terms": null,
+        "features": [
+          "Up to 50 Monthly Orders",
+          "Automatic Review Requests",
+          "Email Templates Library",
+          "Sentiment and Profanity Check",
+          "Display Reviews On-Site",
+          "AI Chat Support"
+        ]
+      },
+      {
+        "name": "Starter",
+        "type": "fixed",
+        "amount": "15.00",
+        "currency": "USD",
+        "billingPeriod": "month",
+        "annualAmount": "144.00",
+        "annualSavingsPercent": 20,
+        "trialDays": null,
+        "terms": null,
+        "features": [
+          "Pricing changes based on order volume",
+          "Collect Photos/Video",
+          "Google Rich Snippets",
+          "Google Shopping Ads",
+          "Reviews Carousel",
+          "AI Chat Support"
+        ]
+      },
+      {
+        "name": "Pro",
+        "type": "fixed",
+        "amount": "119.00",
+        "currency": "USD",
+        "billingPeriod": "month",
+        "annualAmount": "1068.00",
+        "annualSavingsPercent": 25,
+        "trialDays": null,
+        "terms": null,
+        "features": [
+          "Pricing changes based on order volume",
+          "Google Seller Rating",
+          "Custom Questions",
+          "AI Reviews Summary",
+          "Smart Sorting",
+          "AI Chat Support",
+          "Technical Support via Email"
+        ]
+      }
+    ],
+    "categories": [
+      {
+        "handle": "marketing-and-conversion-social-trust-product-reviews",
+        "name": "Product reviews"
+      },
+      {
+        "handle": "store-design-site-optimization-seo",
+        "name": "SEO"
+      }
+    ],
+    "categoryFeatures": [
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Photo reviews",
+        "featureHandle": "cf.product_reviews.display_options.photo_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Video reviews",
+        "featureHandle": "cf.product_reviews.display_options.video_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Star ratings",
+        "featureHandle": "cf.product_reviews.display_options.star_ratings"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Badges",
+        "featureHandle": "cf.product_reviews.display_options.badges"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Carousels",
+        "featureHandle": "cf.product_reviews.display_options.carousels"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Media galleries",
+        "featureHandle": "cf.product_reviews.display_options.media_galleries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Grid layout",
+        "featureHandle": "cf.product_reviews.display_options.grid_layout"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "All reviews page",
+        "featureHandle": "cf.product_reviews.display_options.all_reviews_page"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review highlights",
+        "featureHandle": "cf.product_reviews.display_options.review_highlights"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review summaries",
+        "featureHandle": "cf.product_reviews.display_options.review_summaries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Filtering",
+        "featureHandle": "cf.product_reviews.display_options.filtering"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Rich snippets",
+        "featureHandle": "cf.product_reviews.display_options.rich_snippets"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Email requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.email_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Social media UGC",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.social_media_ugc"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Promotions",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.promotions"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Referrals",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.referrals"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Import and export",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.import_and_export"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review migration",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_migration"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review syndication",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_syndication"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Automations",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.automations"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Lazy loading",
+        "featureHandle": "cf.seo.seo_tools.lazy_loading"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Page indexing",
+        "featureHandle": "cf.seo.seo_tools.page_indexing"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Meta tags",
+        "featureHandle": "cf.seo.seo_tools.meta_tags"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Schemas",
+        "featureHandle": "cf.seo.seo_tools.schemas"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "AI generation",
+        "featureHandle": "cf.seo.seo_tools.ai_generation"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Speed optimization",
+        "featureHandle": "cf.seo.seo_tools.speed_optimization"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Automations",
+        "featureHandle": "cf.seo.seo_tools.automations"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Reporting",
+        "featureHandle": "cf.seo.monitoring_performance.reporting"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Insights and tips",
+        "featureHandle": "cf.seo.monitoring_performance.insights_and_tips"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Analytics",
+        "featureHandle": "cf.seo.monitoring_performance.analytics"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Competitor analysis",
+        "featureHandle": "cf.seo.monitoring_performance.competitor_analysis"
+      },
+      {
+        "category": "store-design-site-optimization-seo",
+        "feature": "Conversion tracking",
+        "featureHandle": "cf.seo.monitoring_performance.conversion_tracking"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "worksWith": [
+      "Checkout",
+      "Customer accounts",
+      "Shopify Flow",
+      "Shopify Admin",
+      "Facebook",
+      "Google",
+      "Instagram",
+      "Klaviyo",
+      "pagefly"
+    ],
+    "iconUrl": "https://cdn.shopify.com/app-store/listing_images/659062da3dcade1068da9e28c3d120c5/icon/CIzTtYS0i4cDEAE=.png",
+    "topPosition": null,
+    "topPositionSource": null,
+    "topPositionChange": null,
+    "positionCount": 0,
+    "positions": [],
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-06T13:53:13.375Z"
+  },
+  {
+    "recordType": "app",
+    "schemaVersion": "2.0",
+    "runId": "o5Z808p4RDEJC1QYX",
+    "observedAt": "2026-12-09T00:12:13.506Z",
+    "handle": "trustshop",
+    "appUrl": "https://apps.shopify.com/trustshop",
+    "name": "TrustShop: Product Reviews",
+    "requested": false,
+    "profileStatus": "profiled",
+    "profileReason": null,
+    "tagline": "Build strong social proof and boost conversions with unlimited product reviews, testimonials, and UGC. Start free now!",
+    "developerName": "Trust1.io",
+    "developerUrl": "https://apps.shopify.com/partners/bestapps",
+    "launchDate": "2023-11-15",
+    "builtForShopify": true,
+    "rating": 4.9,
+    "reviewCount": 393,
+    "ratingBreakdown": {
+      "1": 4,
+      "2": 1,
+      "3": 3,
+      "4": 15,
+      "5": 370
+    },
+    "pricingHint": "Free plan available",
+    "pricingSummary": "Free plan available. Free trial available.",
+    "pricingModel": "free_plan_and_paid",
+    "hasFreePlan": true,
+    "hasFreeTrial": true,
+    "lowestPaidMonthlyPrice": "9.90",
+    "currency": "USD",
+    "pricesAreLocalEstimates": false,
+    "priceNote": null,
+    "planCount": 3,
+    "pricingPlans": [
+      {
+        "name": "Free",
+        "type": "free",
+        "amount": "0.00",
+        "currency": null,
+        "billingPeriod": null,
+        "annualAmount": null,
+        "annualSavingsPercent": null,
+        "trialDays": null,
+        "terms": null,
+        "features": [
+          "Product reviews & store reviews",
+          "Basic widget displays",
+          "Review request emails",
+          "Custom email domain",
+          "Amazon, AliExpress reviews importer",
+          "SEO rich snippets"
+        ]
+      },
+      {
+        "name": "Unlimited",
+        "type": "fixed",
+        "amount": "9.90",
+        "currency": "USD",
+        "billingPeriod": "month",
+        "annualAmount": null,
+        "annualSavingsPercent": null,
+        "trialDays": 7,
+        "terms": null,
+        "features": [
+          "Everything in Free",
+          "Photo & video reviews",
+          "Full widget customization",
+          "Unlimited review requests",
+          "Discount codes for reviews",
+          "Verified buyer badges",
+          "Reply to reviews with AI",
+          "Google Shopping integration"
+        ]
+      },
+      {
+        "name": "AI-Powered",
+        "type": "fixed",
+        "amount": "29.90",
+        "currency": "USD",
+        "billingPeriod": "month",
+        "annualAmount": null,
+        "annualSavingsPercent": null,
+        "trialDays": 7,
+        "terms": null,
+        "features": [
+          "Everything in Unlimited",
+          "AI reviews summary",
+          "AI-assisted review writing",
+          "Automatic review translation",
+          "Multi-language widgets"
+        ]
+      }
+    ],
+    "categories": [
+      {
+        "handle": "marketing-and-conversion-social-trust-product-reviews",
+        "name": "Product reviews"
+      },
+      {
+        "handle": "marketing-and-conversion-social-trust-social-proof",
+        "name": "Social proof"
+      }
+    ],
+    "categoryFeatures": [
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Testimonials",
+        "featureHandle": "cf.product_reviews.display_options.testimonials"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Photo reviews",
+        "featureHandle": "cf.product_reviews.display_options.photo_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Video reviews",
+        "featureHandle": "cf.product_reviews.display_options.video_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Star ratings",
+        "featureHandle": "cf.product_reviews.display_options.star_ratings"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Voting",
+        "featureHandle": "cf.product_reviews.display_options.voting"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Badges",
+        "featureHandle": "cf.product_reviews.display_options.badges"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Carousels",
+        "featureHandle": "cf.product_reviews.display_options.carousels"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Media galleries",
+        "featureHandle": "cf.product_reviews.display_options.media_galleries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Grid layout",
+        "featureHandle": "cf.product_reviews.display_options.grid_layout"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Tabs or sidebars",
+        "featureHandle": "cf.product_reviews.display_options.tabs_or_sidebars"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "All reviews page",
+        "featureHandle": "cf.product_reviews.display_options.all_reviews_page"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Top reviews",
+        "featureHandle": "cf.product_reviews.display_options.top_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review highlights",
+        "featureHandle": "cf.product_reviews.display_options.review_highlights"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review summaries",
+        "featureHandle": "cf.product_reviews.display_options.review_summaries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Q&A",
+        "featureHandle": "cf.product_reviews.display_options.q_and_a"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Product grouping",
+        "featureHandle": "cf.product_reviews.display_options.product_grouping"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Filtering",
+        "featureHandle": "cf.product_reviews.display_options.filtering"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Rich snippets",
+        "featureHandle": "cf.product_reviews.display_options.rich_snippets"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Email requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.email_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "SMS requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.sms_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Push notifications",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.push_notifications"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Social media UGC",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.social_media_ugc"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Pop-ups",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.pop_ups"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Forms",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.forms"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Surveys",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.surveys"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "QR codes",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.qr_codes"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Promotions",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.promotions"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Referrals",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.referrals"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Import and export",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.import_and_export"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review migration",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_migration"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review syndication",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_syndication"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Automations",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.automations"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Custom requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.custom_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "UGC",
+        "featureHandle": "cf.social_proof.content_types.ugc"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Photos",
+        "featureHandle": "cf.social_proof.content_types.photos"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Videos",
+        "featureHandle": "cf.social_proof.content_types.videos"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Reels",
+        "featureHandle": "cf.social_proof.content_types.reels"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Hashtags",
+        "featureHandle": "cf.social_proof.content_types.hashtags"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Reviews",
+        "featureHandle": "cf.social_proof.content_types.reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Product views",
+        "featureHandle": "cf.social_proof.display_options.product_views"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Review count",
+        "featureHandle": "cf.social_proof.display_options.review_count"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Custom notifications",
+        "featureHandle": "cf.social_proof.display_options.custom_notifications"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Multi-language",
+        "featureHandle": "cf.social_proof.display_options.multi_language"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Shoppable feeds",
+        "featureHandle": "cf.social_proof.display_options.shoppable_feeds"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Custom layouts",
+        "featureHandle": "cf.social_proof.display_options.custom_layouts"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Engagement tracking",
+        "featureHandle": "cf.social_proof.analytics.engagement_tracking"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Conversion tracking",
+        "featureHandle": "cf.social_proof.analytics.conversion_tracking"
+      }
+    ],
+    "languages": [
+      "English",
+      "Vietnamese",
+      "Chinese (Simplified)",
+      "Dutch",
+      "French",
+      "Japanese",
+      "Italian",
+      "Portuguese (Brazil)",
+      "Danish",
+      "Hindi",
+      "Māori",
+      "Swedish",
+      "Spanish",
+      "German"
+    ],
+    "worksWith": [
+      "Checkout",
+      "Customer accounts",
+      "Shopify Flow",
+      "Shopify Admin",
+      "AfterShip, Loox, Stamped",
+      "Air Reviews, Junip, reviews.io",
+      "Judge.me Product Reviews App",
+      "TinySEO, SEOAnt, Review Schema",
+      "Trustoo, Ali Reviews Importer",
+      "TYDAL Product Reviews Gratis"
+    ],
+    "iconUrl": "https://cdn.shopify.com/app-store/listing_images/97bd740ed0597c4d5220e15ae930308d/icon/CKub0pnr1okDEAE=.png",
+    "topPosition": 2,
+    "topPositionSource": "search: product reviews",
+    "topPositionChange": "unchanged",
+    "positionCount": 1,
+    "positions": [
+      {
+        "sourceType": "search",
+        "sourceId": "product reviews",
+        "sourceTitle": "product reviews",
+        "position": 2,
+        "page": 1,
+        "sponsored": false,
+        "previousPosition": 2,
+        "positionDelta": 0,
+        "positionChange": "unchanged",
+        "listingComplete": true
+      }
+    ],
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-06T13:53:06.706Z"
+  },
+  {
+    "recordType": "app",
+    "schemaVersion": "2.0",
+    "runId": "o5Z808p4RDEJC1QYX",
+    "observedAt": "2026-12-09T00:12:15.717Z",
+    "handle": "air-reviews",
+    "appUrl": "https://apps.shopify.com/air-reviews",
+    "name": "AG Product Reviews App & UGC",
+    "requested": false,
+    "profileStatus": "profiled",
+    "profileReason": null,
+    "tagline": "Shopify Product Reviews App by AirApps. Air Product reviews provide appealing, customizable reviews widgets, and diverse solutions to collect more reviews.",
+    "developerName": "Air Reviews by Avada",
+    "developerUrl": "https://apps.shopify.com/partners/airapps",
+    "launchDate": "2022-09-30",
+    "builtForShopify": false,
+    "rating": 4.9,
+    "reviewCount": 3190,
+    "ratingBreakdown": {
+      "1": 19,
+      "2": 2,
+      "3": 6,
+      "4": 85,
+      "5": 3078
+    },
+    "pricingHint": "Free",
+    "pricingSummary": "Free",
+    "pricingModel": "free",
+    "hasFreePlan": true,
+    "hasFreeTrial": false,
+    "lowestPaidMonthlyPrice": null,
+    "currency": null,
+    "pricesAreLocalEstimates": false,
+    "priceNote": null,
+    "planCount": 0,
+    "pricingPlans": [],
+    "categories": [
+      {
+        "handle": "marketing-and-conversion-social-trust-product-reviews",
+        "name": "Product reviews"
+      }
+    ],
+    "categoryFeatures": [
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Testimonials",
+        "featureHandle": "cf.product_reviews.display_options.testimonials"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Photo reviews",
+        "featureHandle": "cf.product_reviews.display_options.photo_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Star ratings",
+        "featureHandle": "cf.product_reviews.display_options.star_ratings"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Voting",
+        "featureHandle": "cf.product_reviews.display_options.voting"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Badges",
+        "featureHandle": "cf.product_reviews.display_options.badges"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Carousels",
+        "featureHandle": "cf.product_reviews.display_options.carousels"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Media galleries",
+        "featureHandle": "cf.product_reviews.display_options.media_galleries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Grid layout",
+        "featureHandle": "cf.product_reviews.display_options.grid_layout"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Tabs or sidebars",
+        "featureHandle": "cf.product_reviews.display_options.tabs_or_sidebars"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "All reviews page",
+        "featureHandle": "cf.product_reviews.display_options.all_reviews_page"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Top reviews",
+        "featureHandle": "cf.product_reviews.display_options.top_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review highlights",
+        "featureHandle": "cf.product_reviews.display_options.review_highlights"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review summaries",
+        "featureHandle": "cf.product_reviews.display_options.review_summaries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Filtering",
+        "featureHandle": "cf.product_reviews.display_options.filtering"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Rich snippets",
+        "featureHandle": "cf.product_reviews.display_options.rich_snippets"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Email requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.email_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Push notifications",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.push_notifications"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Social media UGC",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.social_media_ugc"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Pop-ups",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.pop_ups"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Forms",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.forms"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "QR codes",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.qr_codes"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Promotions",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.promotions"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Import and export",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.import_and_export"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review migration",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_migration"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review syndication",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_syndication"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Automations",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.automations"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Custom requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.custom_requests"
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish",
+      "Japanese",
+      "Italian",
+      "Korean",
+      "Dutch",
+      "Portuguese (Portugal)",
+      "Chinese (Simplified)",
+      "Chinese (Traditional)",
+      "French",
+      "German"
+    ],
+    "worksWith": [
+      "Checkout",
+      "Shopify Flow",
+      "Shopify Admin",
+      "Flow",
+      "Joy Rewards & Loyalty Program",
+      "Klaviyo: Email Marketing & SMS",
+      "PageFly Landing Page Builder",
+      "PushOwl/Brevo: Email,Push,SMS",
+      "Transcy: AI Language Translate"
+    ],
+    "iconUrl": "https://cdn.shopify.com/app-store/listing_images/d636d73c74c4684a910d23211e0e6ddf/icon/CKrnvPGt_pMDEAE=.png",
+    "topPosition": 4,
+    "topPositionSource": "search: product reviews",
+    "topPositionChange": "unchanged",
+    "positionCount": 1,
+    "positions": [
+      {
+        "sourceType": "search",
+        "sourceId": "product reviews",
+        "sourceTitle": "product reviews",
+        "position": 4,
+        "page": 1,
+        "sponsored": false,
+        "previousPosition": 4,
+        "positionDelta": 0,
+        "positionChange": "unchanged",
+        "listingComplete": true
+      }
+    ],
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-06T13:53:06.706Z"
+  },
+  {
+    "recordType": "app",
+    "schemaVersion": "2.0",
+    "runId": "o5Z808p4RDEJC1QYX",
+    "observedAt": "2026-12-09T00:12:17.798Z",
+    "handle": "junip",
+    "appUrl": "https://apps.shopify.com/junip",
+    "name": "Junip Product Reviews App & AI",
+    "requested": false,
+    "profileStatus": "profiled",
+    "profileReason": null,
+    "tagline": "Help every shopper make the right decision. Increase conversions & grow your business with product reviews, photo reviews & our AI sales agent. You...",
+    "developerName": "Junip Inc.",
+    "developerUrl": "https://apps.shopify.com/partners/junip-inc",
+    "launchDate": "2019-11-19",
+    "builtForShopify": true,
+    "rating": 4.8,
+    "reviewCount": 1183,
+    "ratingBreakdown": {
+      "1": 4,
+      "2": 4,
+      "3": 21,
+      "4": 62,
+      "5": 1092
+    },
+    "pricingHint": "Free plan available",
+    "pricingSummary": "Free plan available. Free trial available.",
+    "pricingModel": "free_plan_and_paid",
+    "hasFreePlan": true,
+    "hasFreeTrial": true,
+    "lowestPaidMonthlyPrice": "29.00",
+    "currency": "USD",
+    "pricesAreLocalEstimates": false,
+    "priceNote": null,
+    "planCount": 4,
+    "pricingPlans": [
+      {
+        "name": "Free",
+        "type": "free",
+        "amount": "0.00",
+        "currency": null,
+        "billingPeriod": null,
+        "annualAmount": null,
+        "annualSavingsPercent": null,
+        "trialDays": null,
+        "terms": null,
+        "features": [
+          "UNLIMITED orders",
+          "UNLIMITED review request emails",
+          "Mobile first submissions",
+          "Product page widgets",
+          "Rich snippets"
+        ]
+      },
+      {
+        "name": "Core",
+        "type": "fixed",
+        "amount": "29.00",
+        "currency": "USD",
+        "billingPeriod": "month",
+        "annualAmount": null,
+        "annualSavingsPercent": null,
+        "trialDays": 7,
+        "terms": null,
+        "features": [
+          "UNLIMITED orders",
+          "UNLIMITED review requests (w media!)",
+          "Incentives",
+          "Review replies",
+          "Product grouping",
+          "Live chat support"
+        ]
+      },
+      {
+        "name": "Growth",
+        "type": "fixed",
+        "amount": "79.00",
+        "currency": "USD",
+        "billingPeriod": "month",
+        "annualAmount": null,
+        "annualSavingsPercent": null,
+        "trialDays": 7,
+        "terms": null,
+        "features": [
+          "UNLIMITED orders & review request emails",
+          "Google Shopping, TikTok Shop",
+          "Shop App Syndication",
+          "Meta Shops (Facebook & Instagram Shops)",
+          "Marketing intg (ex: Postscript, Klaviyo)",
+          "Search, custom attributes & filters",
+          "All Core features",
+          "Most popular Junip plan"
+        ]
+      },
+      {
+        "name": "Premium",
+        "type": "fixed",
+        "amount": "299.00",
+        "currency": "USD",
+        "billingPeriod": "month",
+        "annualAmount": null,
+        "annualSavingsPercent": null,
+        "trialDays": 7,
+        "terms": null,
+        "features": [
+          "Unlimited orders",
+          "Unlimited review requests",
+          "Junip AI (Sales Agent, Summaries, intg)",
+          "Multi-store management",
+          "API & Custom Apps",
+          "All Growth features"
+        ]
+      }
+    ],
+    "categories": [
+      {
+        "handle": "marketing-and-conversion-social-trust-product-reviews",
+        "name": "Product reviews"
+      },
+      {
+        "handle": "marketing-and-conversion-social-trust-social-proof",
+        "name": "Social proof"
+      }
+    ],
+    "categoryFeatures": [
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Photo reviews",
+        "featureHandle": "cf.product_reviews.display_options.photo_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Video reviews",
+        "featureHandle": "cf.product_reviews.display_options.video_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Star ratings",
+        "featureHandle": "cf.product_reviews.display_options.star_ratings"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Voting",
+        "featureHandle": "cf.product_reviews.display_options.voting"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Badges",
+        "featureHandle": "cf.product_reviews.display_options.badges"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Carousels",
+        "featureHandle": "cf.product_reviews.display_options.carousels"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Media galleries",
+        "featureHandle": "cf.product_reviews.display_options.media_galleries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Grid layout",
+        "featureHandle": "cf.product_reviews.display_options.grid_layout"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "All reviews page",
+        "featureHandle": "cf.product_reviews.display_options.all_reviews_page"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Top reviews",
+        "featureHandle": "cf.product_reviews.display_options.top_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review summaries",
+        "featureHandle": "cf.product_reviews.display_options.review_summaries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Q&A",
+        "featureHandle": "cf.product_reviews.display_options.q_and_a"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Product grouping",
+        "featureHandle": "cf.product_reviews.display_options.product_grouping"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Filtering",
+        "featureHandle": "cf.product_reviews.display_options.filtering"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Rich snippets",
+        "featureHandle": "cf.product_reviews.display_options.rich_snippets"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Email requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.email_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "SMS requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.sms_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Pop-ups",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.pop_ups"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Forms",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.forms"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Surveys",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.surveys"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "QR codes",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.qr_codes"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Import and export",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.import_and_export"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review migration",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_migration"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review syndication",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_syndication"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Automations",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.automations"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Custom requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.custom_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "UGC",
+        "featureHandle": "cf.social_proof.content_types.ugc"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Photos",
+        "featureHandle": "cf.social_proof.content_types.photos"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Videos",
+        "featureHandle": "cf.social_proof.content_types.videos"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Reviews",
+        "featureHandle": "cf.social_proof.content_types.reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Product views",
+        "featureHandle": "cf.social_proof.display_options.product_views"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Review count",
+        "featureHandle": "cf.social_proof.display_options.review_count"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Multi-language",
+        "featureHandle": "cf.social_proof.display_options.multi_language"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Custom layouts",
+        "featureHandle": "cf.social_proof.display_options.custom_layouts"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "worksWith": [
+      "Checkout",
+      "Customer accounts",
+      "Shopify Flow",
+      "Shopify Admin",
+      "Facebook & Instagram Shops",
+      "Google Shopping (Reviews)",
+      "Klaviyo: Email Marketing & SMS",
+      "Rivo Loyalty Rewards Referrals",
+      "Shop App Product Reviews Sync",
+      "TikTok Shop Review Syndication"
+    ],
+    "iconUrl": "https://cdn.shopify.com/app-store/listing_images/96f1afce30a67cdc7d9ac627db24ff70/icon/CKbw46nFy_YCEAE=.png",
+    "topPosition": 5,
+    "topPositionSource": "search: product reviews",
+    "topPositionChange": "minor_move",
+    "positionCount": 1,
+    "positions": [
+      {
+        "sourceType": "search",
+        "sourceId": "product reviews",
+        "sourceTitle": "product reviews",
+        "position": 5,
+        "page": 1,
+        "sponsored": false,
+        "previousPosition": 6,
+        "positionDelta": 1,
+        "positionChange": "minor_move",
+        "listingComplete": true
+      }
+    ],
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-06T13:53:06.706Z"
+  },
+  {
+    "recordType": "app",
+    "schemaVersion": "2.0",
+    "runId": "o5Z808p4RDEJC1QYX",
+    "observedAt": "2026-12-09T00:12:20.088Z",
+    "handle": "klaviyo-reviews",
+    "appUrl": "https://apps.shopify.com/klaviyo-reviews",
+    "name": "Klaviyo: Product Reviews ",
+    "requested": false,
+    "profileStatus": "profiled",
+    "profileReason": null,
+    "tagline": "Collect product reviews and ratings for your Shopify store with automated email and SMS requests. Verified reviews build trust and power segments in Klaviyo.",
+    "developerName": "Klaviyo",
+    "developerUrl": "https://apps.shopify.com/partners/klaviyo",
+    "launchDate": "2022-06-09",
+    "builtForShopify": false,
+    "rating": 4.8,
+    "reviewCount": 236,
+    "ratingBreakdown": {
+      "1": 8,
+      "2": 3,
+      "3": 6,
+      "4": 11,
+      "5": 208
+    },
+    "pricingHint": "Free to install",
+    "pricingSummary": "Free to install",
+    "pricingModel": "free_to_install",
+    "hasFreePlan": true,
+    "hasFreeTrial": false,
+    "lowestPaidMonthlyPrice": "25.00",
+    "currency": "USD",
+    "pricesAreLocalEstimates": false,
+    "priceNote": null,
+    "planCount": 2,
+    "pricingPlans": [
+      {
+        "name": "Free",
+        "type": "free",
+        "amount": "0.00",
+        "currency": null,
+        "billingPeriod": null,
+        "annualAmount": null,
+        "annualSavingsPercent": null,
+        "trialDays": null,
+        "terms": "Reviews free up to 50 orders per month",
+        "features": [
+          "Automate reviews with email and SMS",
+          "Custom questions",
+          "Reward customers with unique coupons",
+          "Import existing reviews"
+        ]
+      },
+      {
+        "name": "Reviews",
+        "type": "fixed",
+        "amount": "25.00",
+        "currency": "USD",
+        "billingPeriod": "month",
+        "annualAmount": null,
+        "annualSavingsPercent": null,
+        "trialDays": null,
+        "terms": "Up to 250 orders, upgrade as you grow",
+        "features": [
+          "All free features",
+          "Review request timing based on delivery"
+        ]
+      }
+    ],
+    "categories": [
+      {
+        "handle": "marketing-and-conversion-social-trust-product-reviews",
+        "name": "Product reviews"
+      }
+    ],
+    "categoryFeatures": [
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Photo reviews",
+        "featureHandle": "cf.product_reviews.display_options.photo_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Star ratings",
+        "featureHandle": "cf.product_reviews.display_options.star_ratings"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Carousels",
+        "featureHandle": "cf.product_reviews.display_options.carousels"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Media galleries",
+        "featureHandle": "cf.product_reviews.display_options.media_galleries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "All reviews page",
+        "featureHandle": "cf.product_reviews.display_options.all_reviews_page"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review summaries",
+        "featureHandle": "cf.product_reviews.display_options.review_summaries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Q&A",
+        "featureHandle": "cf.product_reviews.display_options.q_and_a"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Product grouping",
+        "featureHandle": "cf.product_reviews.display_options.product_grouping"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Filtering",
+        "featureHandle": "cf.product_reviews.display_options.filtering"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Rich snippets",
+        "featureHandle": "cf.product_reviews.display_options.rich_snippets"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Email requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.email_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "SMS requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.sms_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Forms",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.forms"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Import and export",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.import_and_export"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review migration",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_migration"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Automations",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.automations"
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish",
+      "French",
+      "German",
+      "Italian",
+      "Korean",
+      "Portuguese (Brazil)"
+    ],
+    "worksWith": [
+      "Shopify Flow"
+    ],
+    "iconUrl": "https://cdn.shopify.com/app-store/listing_images/8c8e0c8b87fd02ccf30e1a6de052e0ca/icon/CM384_2n0v8CEAE=.png",
+    "topPosition": 6,
+    "topPositionSource": "search: product reviews",
+    "topPositionChange": "minor_move",
+    "positionCount": 1,
+    "positions": [
+      {
+        "sourceType": "search",
+        "sourceId": "product reviews",
+        "sourceTitle": "product reviews",
+        "position": 6,
+        "page": 1,
+        "sponsored": false,
+        "previousPosition": 5,
+        "positionDelta": -1,
+        "positionChange": "minor_move",
+        "listingComplete": true
+      }
+    ],
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-06T13:53:06.706Z"
+  },
+  {
+    "recordType": "app",
+    "schemaVersion": "2.0",
+    "runId": "o5Z808p4RDEJC1QYX",
+    "observedAt": "2026-12-09T00:12:22.526Z",
+    "handle": "lai-reviews",
+    "appUrl": "https://apps.shopify.com/lai-reviews",
+    "name": "LAI Product Reviews App",
+    "requested": false,
+    "profileStatus": "profiled",
+    "profileReason": null,
+    "tagline": "LAI Product Reviews helps you collect photo and video reviews quickly. Increase conversion rate with various review widgets and boost customers engagement",
+    "developerName": "Vegahub Technology Inc",
+    "developerUrl": "https://apps.shopify.com/partners/vegahub-technology-inc",
+    "launchDate": "2020-05-04",
+    "builtForShopify": true,
+    "rating": 4.9,
+    "reviewCount": 587,
+    "ratingBreakdown": {
+      "1": 7,
+      "2": null,
+      "3": null,
+      "4": 9,
+      "5": 571
+    },
+    "pricingHint": "Free",
+    "pricingSummary": "Free",
+    "pricingModel": "free",
+    "hasFreePlan": true,
+    "hasFreeTrial": false,
+    "lowestPaidMonthlyPrice": null,
+    "currency": null,
+    "pricesAreLocalEstimates": false,
+    "priceNote": null,
+    "planCount": 0,
+    "pricingPlans": [],
+    "categories": [
+      {
+        "handle": "marketing-and-conversion-social-trust-product-reviews",
+        "name": "Product reviews"
+      },
+      {
+        "handle": "marketing-and-conversion-social-trust-social-proof",
+        "name": "Social proof"
+      }
+    ],
+    "categoryFeatures": [
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Testimonials",
+        "featureHandle": "cf.product_reviews.display_options.testimonials"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Photo reviews",
+        "featureHandle": "cf.product_reviews.display_options.photo_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Video reviews",
+        "featureHandle": "cf.product_reviews.display_options.video_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Star ratings",
+        "featureHandle": "cf.product_reviews.display_options.star_ratings"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Voting",
+        "featureHandle": "cf.product_reviews.display_options.voting"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Carousels",
+        "featureHandle": "cf.product_reviews.display_options.carousels"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Media galleries",
+        "featureHandle": "cf.product_reviews.display_options.media_galleries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Grid layout",
+        "featureHandle": "cf.product_reviews.display_options.grid_layout"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "All reviews page",
+        "featureHandle": "cf.product_reviews.display_options.all_reviews_page"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review highlights",
+        "featureHandle": "cf.product_reviews.display_options.review_highlights"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review summaries",
+        "featureHandle": "cf.product_reviews.display_options.review_summaries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Q&A",
+        "featureHandle": "cf.product_reviews.display_options.q_and_a"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Product grouping",
+        "featureHandle": "cf.product_reviews.display_options.product_grouping"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Filtering",
+        "featureHandle": "cf.product_reviews.display_options.filtering"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Rich snippets",
+        "featureHandle": "cf.product_reviews.display_options.rich_snippets"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Email requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.email_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Pop-ups",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.pop_ups"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Forms",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.forms"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Promotions",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.promotions"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Import and export",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.import_and_export"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review migration",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_migration"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review syndication",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_syndication"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Automations",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.automations"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Custom requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.custom_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Photos",
+        "featureHandle": "cf.social_proof.content_types.photos"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Videos",
+        "featureHandle": "cf.social_proof.content_types.videos"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Reviews",
+        "featureHandle": "cf.social_proof.content_types.reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Review count",
+        "featureHandle": "cf.social_proof.display_options.review_count"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Liked products",
+        "featureHandle": "cf.social_proof.display_options.liked_products"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Multi-language",
+        "featureHandle": "cf.social_proof.display_options.multi_language"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Custom layouts",
+        "featureHandle": "cf.social_proof.display_options.custom_layouts"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Engagement tracking",
+        "featureHandle": "cf.social_proof.analytics.engagement_tracking"
+      }
+    ],
+    "languages": [
+      "English",
+      "French",
+      "German",
+      "Chinese (Simplified)",
+      "Chinese (Traditional)",
+      "Spanish",
+      "Portuguese (Brazil)",
+      "Swedish",
+      "Turkish"
+    ],
+    "worksWith": [
+      "Shopify Flow",
+      "Shopify Admin",
+      "BON Loyalty Program & Rewards",
+      "GemPages Landing Page Builder",
+      "Klaviyo: Email Marketing & SMS",
+      "PageFly Landing Page Builder"
+    ],
+    "iconUrl": "https://cdn.shopify.com/app-store/listing_images/c2fde25432c44d6aeefb31ba06bbb974/icon/CMry4dSL_YIDEAE=.png",
+    "topPosition": 7,
+    "topPositionSource": "search: product reviews",
+    "topPositionChange": "minor_move",
+    "positionCount": 1,
+    "positions": [
+      {
+        "sourceType": "search",
+        "sourceId": "product reviews",
+        "sourceTitle": "product reviews",
+        "position": 7,
+        "page": 1,
+        "sponsored": false,
+        "previousPosition": 8,
+        "positionDelta": 1,
+        "positionChange": "minor_move",
+        "listingComplete": true
+      }
+    ],
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-06T13:53:06.706Z"
+  },
+  {
+    "recordType": "app",
+    "schemaVersion": "2.0",
+    "runId": "o5Z808p4RDEJC1QYX",
+    "observedAt": "2026-12-09T00:12:24.624Z",
+    "handle": "sealapps-product-review",
+    "appUrl": "https://apps.shopify.com/sealapps-product-review",
+    "name": "CWILL(Trustoo) Product Reviews",
+    "requested": false,
+    "profileStatus": "profiled",
+    "profileReason": null,
+    "tagline": "product reviews shopify, shopify reviews app, best review app for shopify, shopify product reviews app, product reviews shopify app, trustoo, judgeme, loox",
+    "developerName": "CWILL",
+    "developerUrl": "https://apps.shopify.com/partners/sealapps",
+    "launchDate": "2022-01-13",
+    "builtForShopify": true,
+    "rating": 4.9,
+    "reviewCount": 1578,
+    "ratingBreakdown": {
+      "1": 17,
+      "2": 6,
+      "3": 5,
+      "4": 23,
+      "5": 1527
+    },
+    "pricingHint": "Free plan available",
+    "pricingSummary": "Free plan available. Free trial available.",
+    "pricingModel": "free_plan_and_paid",
+    "hasFreePlan": true,
+    "hasFreeTrial": true,
+    "lowestPaidMonthlyPrice": "11.99",
+    "currency": "USD",
+    "pricesAreLocalEstimates": false,
+    "priceNote": null,
+    "planCount": 3,
+    "pricingPlans": [
+      {
+        "name": "Free",
+        "type": "free",
+        "amount": "0.00",
+        "currency": null,
+        "billingPeriod": null,
+        "annualAmount": null,
+        "annualSavingsPercent": null,
+        "trialDays": null,
+        "terms": null,
+        "features": [
+          "Unlimited product and store reviews",
+          "Display 6 reviews per product",
+          "10+ free review widgets",
+          "Widgets & email template customization",
+          "24/7 Chat support"
+        ]
+      },
+      {
+        "name": "Essential",
+        "type": "fixed",
+        "amount": "11.99",
+        "currency": "USD",
+        "billingPeriod": "month",
+        "annualAmount": "115.10",
+        "annualSavingsPercent": 20,
+        "trialDays": 7,
+        "terms": null,
+        "features": [
+          "Unlimited product and store reviews",
+          "Show unlimited reviews",
+          "Google snippet",
+          "Branded email templates",
+          "Reply reviews",
+          "Auto translate 1 language"
+        ]
+      },
+      {
+        "name": "Pro",
+        "type": "fixed",
+        "amount": "29.99",
+        "currency": "USD",
+        "billingPeriod": "month",
+        "annualAmount": "287.90",
+        "annualSavingsPercent": 20,
+        "trialDays": 7,
+        "terms": null,
+        "features": [
+          "Unlimited product and store reviews",
+          "Google shopping",
+          "Collect video reviews",
+          "Multi-language translation",
+          "App integrations & API",
+          "Product grouping"
+        ]
+      }
+    ],
+    "categories": [
+      {
+        "handle": "marketing-and-conversion-social-trust-product-reviews",
+        "name": "Product reviews"
+      }
+    ],
+    "categoryFeatures": [
+      {
+        "category": "marketing-and-conversion-marketing-email-marketing",
+        "feature": "Email campaigns",
+        "featureHandle": "cf.email_marketing.campaign_types.email_campaigns"
+      },
+      {
+        "category": "marketing-and-conversion-marketing-email-marketing",
+        "feature": "Discounts",
+        "featureHandle": "cf.email_marketing.campaign_types.discounts"
+      },
+      {
+        "category": "marketing-and-conversion-marketing-email-marketing",
+        "feature": "Rewards",
+        "featureHandle": "cf.email_marketing.campaign_types.rewards"
+      },
+      {
+        "category": "marketing-and-conversion-marketing-email-marketing",
+        "feature": "Promotions",
+        "featureHandle": "cf.email_marketing.campaign_types.promotions"
+      },
+      {
+        "category": "marketing-and-conversion-marketing-email-marketing",
+        "feature": "Product reviews",
+        "featureHandle": "cf.email_marketing.campaign_types.product_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-marketing-email-marketing",
+        "feature": "Templates",
+        "featureHandle": "cf.email_marketing.managing_campaigns.templates"
+      },
+      {
+        "category": "marketing-and-conversion-marketing-email-marketing",
+        "feature": "Translation",
+        "featureHandle": "cf.email_marketing.managing_campaigns.translation"
+      },
+      {
+        "category": "marketing-and-conversion-marketing-email-marketing",
+        "feature": "Automations",
+        "featureHandle": "cf.email_marketing.managing_campaigns.automations"
+      },
+      {
+        "category": "marketing-and-conversion-marketing-email-marketing",
+        "feature": "Reporting",
+        "featureHandle": "cf.email_marketing.managing_campaigns.reporting"
+      },
+      {
+        "category": "marketing-and-conversion-marketing-email-marketing",
+        "feature": "Analytics",
+        "featureHandle": "cf.email_marketing.managing_campaigns.analytics"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Testimonials",
+        "featureHandle": "cf.product_reviews.display_options.testimonials"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Photo reviews",
+        "featureHandle": "cf.product_reviews.display_options.photo_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Video reviews",
+        "featureHandle": "cf.product_reviews.display_options.video_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Star ratings",
+        "featureHandle": "cf.product_reviews.display_options.star_ratings"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Voting",
+        "featureHandle": "cf.product_reviews.display_options.voting"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Badges",
+        "featureHandle": "cf.product_reviews.display_options.badges"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Carousels",
+        "featureHandle": "cf.product_reviews.display_options.carousels"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Media galleries",
+        "featureHandle": "cf.product_reviews.display_options.media_galleries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Grid layout",
+        "featureHandle": "cf.product_reviews.display_options.grid_layout"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Tabs or sidebars",
+        "featureHandle": "cf.product_reviews.display_options.tabs_or_sidebars"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "All reviews page",
+        "featureHandle": "cf.product_reviews.display_options.all_reviews_page"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Top reviews",
+        "featureHandle": "cf.product_reviews.display_options.top_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review highlights",
+        "featureHandle": "cf.product_reviews.display_options.review_highlights"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review summaries",
+        "featureHandle": "cf.product_reviews.display_options.review_summaries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Q&A",
+        "featureHandle": "cf.product_reviews.display_options.q_and_a"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Product grouping",
+        "featureHandle": "cf.product_reviews.display_options.product_grouping"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Filtering",
+        "featureHandle": "cf.product_reviews.display_options.filtering"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Rich snippets",
+        "featureHandle": "cf.product_reviews.display_options.rich_snippets"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Email requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.email_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Social media UGC",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.social_media_ugc"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Pop-ups",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.pop_ups"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Forms",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.forms"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Promotions",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.promotions"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Referrals",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.referrals"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Import and export",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.import_and_export"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review migration",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_migration"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review syndication",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_syndication"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Automations",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.automations"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Custom requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.custom_requests"
+      }
+    ],
+    "languages": [
+      "French",
+      "English",
+      "Spanish",
+      "Italian",
+      "Japanese",
+      "Portuguese (Brazil)",
+      "Chinese (Simplified)",
+      "German",
+      "Dutch",
+      "Portuguese (Portugal)",
+      "Czech",
+      "Danish",
+      "Norwegian (Bokmål)",
+      "Polish",
+      "Finnish",
+      "Swedish",
+      "Turkish",
+      "Thai",
+      "Chinese (Traditional)",
+      "Korean"
+    ],
+    "worksWith": [
+      "Checkout",
+      "Customer accounts",
+      "Shopify Flow",
+      "Shopify Admin",
+      "Aliexpress",
+      "DSers",
+      "LOOX",
+      "Pagefly",
+      "product reviews gratis",
+      "reviews.io"
+    ],
+    "iconUrl": "https://cdn.shopify.com/app-store/listing_images/88d8c68b44115c8ca0ed9eba8c945b2c/icon/CIKMvsf97ZUDEAE=.png",
+    "topPosition": 8,
+    "topPositionSource": "search: product reviews",
+    "topPositionChange": "minor_move",
+    "positionCount": 1,
+    "positions": [
+      {
+        "sourceType": "search",
+        "sourceId": "product reviews",
+        "sourceTitle": "product reviews",
+        "position": 8,
+        "page": 1,
+        "sponsored": false,
+        "previousPosition": 7,
+        "positionDelta": -1,
+        "positionChange": "minor_move",
+        "listingComplete": true
+      }
+    ],
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-06T13:53:06.706Z"
+  },
+  {
+    "recordType": "app",
+    "schemaVersion": "2.0",
+    "runId": "o5Z808p4RDEJC1QYX",
+    "observedAt": "2026-12-09T00:12:26.825Z",
+    "handle": "doran-reviews-questions",
+    "appUrl": "https://apps.shopify.com/doran-reviews-questions",
+    "name": "Doran Product Reviews & Q&A",
+    "requested": false,
+    "profileStatus": "profiled",
+    "profileReason": null,
+    "tagline": "Looking for a powerful product reviews ugc app to build trust for your store? Doran, all-in-one product reviews app allows you to collect, manage &...",
+    "developerName": "Doran",
+    "developerUrl": "https://apps.shopify.com/partners/doranapp",
+    "launchDate": "2024-03-29",
+    "builtForShopify": true,
+    "rating": 4.9,
+    "reviewCount": 699,
+    "ratingBreakdown": {
+      "1": 5,
+      "2": 4,
+      "3": 1,
+      "4": 17,
+      "5": 672
+    },
+    "pricingHint": "Free",
+    "pricingSummary": "Free",
+    "pricingModel": "free",
+    "hasFreePlan": true,
+    "hasFreeTrial": false,
+    "lowestPaidMonthlyPrice": null,
+    "currency": null,
+    "pricesAreLocalEstimates": false,
+    "priceNote": null,
+    "planCount": 0,
+    "pricingPlans": [],
+    "categories": [
+      {
+        "handle": "marketing-and-conversion-social-trust-product-reviews",
+        "name": "Product reviews"
+      },
+      {
+        "handle": "marketing-and-conversion-social-trust-social-proof",
+        "name": "Social proof"
+      }
+    ],
+    "categoryFeatures": [
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Testimonials",
+        "featureHandle": "cf.product_reviews.display_options.testimonials"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Photo reviews",
+        "featureHandle": "cf.product_reviews.display_options.photo_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Video reviews",
+        "featureHandle": "cf.product_reviews.display_options.video_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Star ratings",
+        "featureHandle": "cf.product_reviews.display_options.star_ratings"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Voting",
+        "featureHandle": "cf.product_reviews.display_options.voting"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Badges",
+        "featureHandle": "cf.product_reviews.display_options.badges"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Carousels",
+        "featureHandle": "cf.product_reviews.display_options.carousels"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Media galleries",
+        "featureHandle": "cf.product_reviews.display_options.media_galleries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Grid layout",
+        "featureHandle": "cf.product_reviews.display_options.grid_layout"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Tabs or sidebars",
+        "featureHandle": "cf.product_reviews.display_options.tabs_or_sidebars"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "All reviews page",
+        "featureHandle": "cf.product_reviews.display_options.all_reviews_page"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Top reviews",
+        "featureHandle": "cf.product_reviews.display_options.top_reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review highlights",
+        "featureHandle": "cf.product_reviews.display_options.review_highlights"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review summaries",
+        "featureHandle": "cf.product_reviews.display_options.review_summaries"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Q&A",
+        "featureHandle": "cf.product_reviews.display_options.q_and_a"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Product grouping",
+        "featureHandle": "cf.product_reviews.display_options.product_grouping"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Filtering",
+        "featureHandle": "cf.product_reviews.display_options.filtering"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Rich snippets",
+        "featureHandle": "cf.product_reviews.display_options.rich_snippets"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Email requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.email_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Social media UGC",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.social_media_ugc"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Pop-ups",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.pop_ups"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Forms",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.forms"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Surveys",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.surveys"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "QR codes",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.qr_codes"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Promotions",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.promotions"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Import and export",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.import_and_export"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review migration",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_migration"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Review syndication",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.review_syndication"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Automations",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.automations"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-product-reviews",
+        "feature": "Custom requests",
+        "featureHandle": "cf.product_reviews.ways_to_collect_reviews.custom_requests"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "UGC",
+        "featureHandle": "cf.social_proof.content_types.ugc"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Photos",
+        "featureHandle": "cf.social_proof.content_types.photos"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Videos",
+        "featureHandle": "cf.social_proof.content_types.videos"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Reviews",
+        "featureHandle": "cf.social_proof.content_types.reviews"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Product views",
+        "featureHandle": "cf.social_proof.display_options.product_views"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Review count",
+        "featureHandle": "cf.social_proof.display_options.review_count"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Multi-language",
+        "featureHandle": "cf.social_proof.display_options.multi_language"
+      },
+      {
+        "category": "marketing-and-conversion-social-trust-social-proof",
+        "feature": "Engagement tracking",
+        "featureHandle": "cf.social_proof.analytics.engagement_tracking"
+      }
+    ],
+    "languages": [
+      "English",
+      "Afrikaans",
+      "Amharic",
+      "Arabic",
+      "Azerbaijani",
+      "Belarusian",
+      "Bulgarian",
+      "Bosnian",
+      "Catalan",
+      "Czech",
+      "Danish",
+      "German",
+      "Greek",
+      "Esperanto",
+      "Spanish",
+      "Estonian",
+      "Basque",
+      "Persian",
+      "Finnish",
+      "French",
+      "Irish",
+      "Scottish Gaelic",
+      "Galician",
+      "Gujarati",
+      "Hausa",
+      "Hebrew",
+      "Hindi",
+      "Croatian",
+      "Hungarian",
+      "Armenian",
+      "Indonesian",
+      "Igbo",
+      "Icelandic",
+      "Italian",
+      "Japanese",
+      "Javanese",
+      "Khmer",
+      "Kannada",
+      "Korean",
+      "Kyrgyz",
+      "Luxembourgish",
+      "Latvian",
+      "Malagasy",
+      "Malayalam",
+      "Mongolian",
+      "Marathi",
+      "Malay",
+      "Maltese",
+      "Dutch",
+      "Norwegian",
+      "Punjabi",
+      "Polish",
+      "Pashto",
+      "Portuguese (Brazil)",
+      "Portuguese (Portugal)",
+      "Romanian",
+      "Russian",
+      "Slovak",
+      "Slovenian",
+      "Sundanese",
+      "Swedish",
+      "Swahili",
+      "Tamil",
+      "Telugu",
+      "Thai",
+      "Ukrainian",
+      "Urdu",
+      "Uzbek",
+      "Vietnamese",
+      "Chinese (Traditional)",
+      "Chinese (Simplified)"
+    ],
+    "worksWith": [
+      "Customer accounts",
+      "Shopify Flow",
+      "Shopify Admin",
+      "AfterShip Order Tracking",
+      "Amazon, Esty, AliExpress",
+      "Flow, Flipkart, Meesho",
+      "Klaviyo: Email Marketing & SMS",
+      "Omnisend Email Marketing & SMS",
+      "Trustpilot, Chrome Extension"
+    ],
+    "iconUrl": "https://cdn.shopify.com/app-store/listing_images/5c4247256eb693905c11ca79b23d4547/icon/CNn_4uiCw44DEAE=.png",
+    "topPosition": 9,
+    "topPositionSource": "search: product reviews",
+    "topPositionChange": "unchanged",
+    "positionCount": 1,
+    "positions": [
+      {
+        "sourceType": "search",
+        "sourceId": "product reviews",
+        "sourceTitle": "product reviews",
+        "position": 9,
+        "page": 1,
+        "sponsored": false,
+        "previousPosition": 9,
+        "positionDelta": 0,
+        "positionChange": "unchanged",
+        "listingComplete": true
+      }
+    ],
+    "changeStatus": "changed",
+    "changeTypes": [
+      "review_count_changed"
+    ],
+    "changes": [
+      {
+        "changeType": "review_count_changed",
+        "field": "reviewCount",
+        "oldValue": 703,
+        "newValue": 699,
+        "delta": -4
+      }
+    ],
+    "previousObservedAt": "2026-12-06T13:53:06.706Z"
+  },
+  {
+    "recordType": "app",
+    "schemaVersion": "2.0",
+    "runId": "o5Z808p4RDEJC1QYX",
+    "observedAt": "2026-12-09T00:12:27.398Z",
+    "handle": "reviews-co-uk-product-and-merchant-review-collection",
+    "appUrl": "https://apps.shopify.com/reviews-co-uk-product-and-merchant-review-collection",
+    "name": "REVIEWS.io Product Reviews App",
+    "requested": false,
+    "profileStatus": "beyondMaxApps",
+    "profileReason": "Beyond \"maxApps\" (10).",
+    "tagline": null,
+    "developerName": null,
+    "developerUrl": null,
+    "launchDate": null,
+    "builtForShopify": false,
+    "rating": 4.7,
+    "reviewCount": 780,
+    "ratingBreakdown": null,
+    "pricingHint": "Free plan available",
+    "pricingSummary": null,
+    "pricingModel": null,
+    "hasFreePlan": null,
+    "hasFreeTrial": null,
+    "lowestPaidMonthlyPrice": null,
+    "currency": null,
+    "pricesAreLocalEstimates": null,
+    "priceNote": null,
+    "planCount": null,
+    "pricingPlans": null,
+    "categories": null,
+    "languages": null,
+    "worksWith": null,
+    "iconUrl": null,
+    "topPosition": 10,
+    "topPositionSource": "search: product reviews",
+    "topPositionChange": "unchanged",
+    "positionCount": 1,
+    "positions": [
+      {
+        "sourceType": "search",
+        "sourceId": "product reviews",
+        "sourceTitle": "product reviews",
+        "position": 10,
+        "page": 1,
+        "sponsored": false,
+        "previousPosition": 10,
+        "positionDelta": 0,
+        "positionChange": "unchanged",
+        "listingComplete": true
+      }
+    ],
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-06T13:53:06.706Z"
+  }
+]
